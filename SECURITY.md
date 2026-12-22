@@ -8,7 +8,7 @@ Only the latest version of `extract-recommended-actions.ps1` on the default bran
 
 Please report suspected vulnerabilities privately by email to [trymhaak2@icloud.com](mailto:trymhaak2@icloud.com). Do not open a public GitHub issue for security problems.
 
-The disclosure policy that applies to reports is published at https://trym.cloud/security/disclosure/.
+The disclosure policy that applies to reports is published at https://trym.vidt.no/security/disclosure/.
 
 A useful report includes:
 

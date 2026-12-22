@@ -110,7 +110,7 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 
 Maintained by Trym Håkansson.
 
-- Security page: https://trym.cloud/security/
+- Security page: https://trym.vidt.no/security/
 - GitHub: [@trymhaak](https://github.com/trymhaak)
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md).
